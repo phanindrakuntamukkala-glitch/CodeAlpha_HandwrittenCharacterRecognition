@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Information</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>📊 Model Information</h1>
+
+        <p class="subtitle">
+            Complete details about the trained AI model.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Accuracy</h3>
+                <p>{{ model.accuracy }}</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Dataset</h3>
+                <p>{{ model.dataset }}</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Epochs</h3>
+                <p>{{ model.epochs }}</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Classes</h3>
+                <p>10</p>
+            </div>
+
+        </div>
+
+        <table class="model-table">
+
+            <tr>
+                <td><strong>Project Name</strong></td>
+                <td>{{ model.project_name }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Model Type</strong></td>
+                <td>{{ model.model_name }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Dataset</strong></td>
+                <td>{{ model.dataset }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Framework</strong></td>
+                <td>{{ model.framework }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Programming Language</strong></td>
+                <td>{{ model.language }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Frontend</strong></td>
+                <td>{{ model.frontend }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Backend</strong></td>
+                <td>{{ model.backend }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Training Images</strong></td>
+                <td>{{ model.training_images }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Testing Images</strong></td>
+                <td>{{ model.testing_images }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Image Size</strong></td>
+                <td>{{ model.image_size }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Number of Classes</strong></td>
+                <td>{{ model.classes }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Epochs</strong></td>
+                <td>{{ model.epochs }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Optimizer</strong></td>
+                <td>{{ model.optimizer }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Loss Function</strong></td>
+                <td>{{ model.loss_function }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Activation Function</strong></td>
+                <td>{{ model.activation }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Model File</strong></td>
+                <td>{{ model.model_file }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Prediction Output</strong></td>
+                <td>{{ model.prediction }}</td>
+            </tr>
+
+            <tr>
+                <td><strong>Final Test Accuracy</strong></td>
+                <td>{{ model.accuracy }}</td>
+            </tr>
+
+        </table>
+
+        <br><br>
+
+        <h2>🚀 Technologies Used</h2>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Python</h3>
+            </div>
+
+            <div class="stat-card">
+                <h3>TensorFlow</h3>
+            </div>
+
+            <div class="stat-card">
+                <h3>Flask</h3>
+            </div>
+
+            <div class="stat-card">
+                <h3>OpenCV</h3>
+            </div>
+
+            <div class="stat-card">
+                <h3>NumPy</h3>
+            </div>
+
+            <div class="stat-card">
+                <h3>HTML/CSS</h3>
+            </div>
+
+        </div>
+
+        <br>
+
+        <a href="/" class="menu-btn architecture">
+            🏠 Back to Home
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

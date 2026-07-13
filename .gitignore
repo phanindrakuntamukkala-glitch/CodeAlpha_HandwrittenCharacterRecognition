@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS system file
+.DS_Store
+
+# Uploaded images
+static/uploads/*
+!static/uploads/.gitkeep
+
+# VS Code settings (optional)
+.vscode/
+
+# Log files
+*.log

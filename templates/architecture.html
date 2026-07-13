@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Model Architecture</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card architecture">
+
+<h1>🧠 CNN Model Architecture</h1>
+
+<p>
+This project uses a Convolutional Neural Network (CNN)
+trained on the MNIST handwritten digit dataset.
+</p>
+
+<div class="layer">
+
+<div class="box input">
+Input Image
+<br>
+28 × 28 × 1
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box conv">
+Conv2D
+<br>
+32 Filters
+<br>
+3 × 3
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box pool">
+MaxPooling
+<br>
+2 × 2
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box conv">
+Conv2D
+<br>
+64 Filters
+<br>
+3 × 3
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box pool">
+MaxPooling
+<br>
+2 × 2
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box flatten">
+Flatten
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box dense">
+Dense
+<br>
+128 Neurons
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box dropout">
+Dropout
+<br>
+0.5
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="box output">
+Output
+<br>
+10 Classes
+</div>
+
+</div>
+
+<br>
+
+<table>
+
+<tr>
+<td><strong>Dataset</strong></td>
+<td>MNIST</td>
+</tr>
+
+<tr>
+<td><strong>Training Images</strong></td>
+<td>60,000</td>
+</tr>
+
+<tr>
+<td><strong>Testing Images</strong></td>
+<td>10,000</td>
+</tr>
+
+<tr>
+<td><strong>Optimizer</strong></td>
+<td>Adam</td>
+</tr>
+
+<tr>
+<td><strong>Loss</strong></td>
+<td>Sparse Categorical Crossentropy</td>
+</tr>
+
+<tr>
+<td><strong>Epochs</strong></td>
+<td>10</td>
+</tr>
+
+<tr>
+<td><strong>Activation</strong></td>
+<td>ReLU + Softmax</td>
+</tr>
+
+<tr>
+<td><strong>Accuracy</strong></td>
+<td>99.23%</td>
+</tr>
+
+</table>
+
+<br>
+
+<a href="/">🏠 Home</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

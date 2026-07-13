@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Performance</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>📈 Training Performance</h1>
+
+<p class="subtitle">
+CNN model performance after training on the MNIST dataset.
+</p>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Accuracy</h3>
+<p>99.23%</p>
+</div>
+
+<div class="stat-card">
+<h3>Epochs</h3>
+<p>10</p>
+</div>
+
+<div class="stat-card">
+<h3>Training Images</h3>
+<p>60,000</p>
+</div>
+
+<div class="stat-card">
+<h3>Testing Images</h3>
+<p>10,000</p>
+</div>
+
+</div>
+
+<h2>📊 Performance Metrics</h2>
+
+<table class="model-table">
+
+<tr>
+<td><strong>Training Accuracy</strong></td>
+<td>99.50%</td>
+</tr>
+
+<tr>
+<td><strong>Validation Accuracy</strong></td>
+<td>99.23%</td>
+</tr>
+
+<tr>
+<td><strong>Optimizer</strong></td>
+<td>Adam</td>
+</tr>
+
+<tr>
+<td><strong>Loss Function</strong></td>
+<td>Sparse Categorical Crossentropy</td>
+</tr>
+
+<tr>
+<td><strong>Activation</strong></td>
+<td>ReLU + Softmax</td>
+</tr>
+
+<tr>
+<td><strong>Dataset</strong></td>
+<td>MNIST</td>
+</tr>
+
+<tr>
+<td><strong>Prediction Speed</strong></td>
+<td>Less than 20 ms</td>
+</tr>
+
+<tr>
+<td><strong>Output Classes</strong></td>
+<td>10 Digits (0–9)</td>
+</tr>
+
+</table>
+
+<br>
+
+<h2>🏆 Performance Summary</h2>
+
+<ul style="text-align:left; line-height:2;">
+
+<li>✅ CNN-based handwritten digit recognition.</li>
+
+<li>✅ Achieved 99.23% test accuracy.</li>
+
+<li>✅ Uses TensorFlow & Keras.</li>
+
+<li>✅ Fast real-time prediction.</li>
+
+<li>✅ Flask web application.</li>
+
+<li>✅ Supports PNG, JPG and JPEG images.</li>
+
+</ul>
+
+<br>
+
+<a href="/" class="menu-btn architecture">
+🏠 Back to Home
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Handwritten Character Recognition</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🤖 AI Handwritten Character Recognition</h1>
+
+        <p class="subtitle">
+            Upload a handwritten digit image and let our CNN model predict it
+            with high accuracy.
+        </p>
+
+        <!-- Dashboard Cards -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Accuracy</h3>
+                <p>99.23%</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Dataset</h3>
+                <p>MNIST</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Epochs</h3>
+                <p>10</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>CNN Layers</h3>
+                <p>8</p>
+            </div>
+
+        </div>
+
+        <!-- Upload -->
+
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+
+            <label class="upload-box">
+
+                <span class="upload-icon">📁</span>
+
+                <h3>Click to Upload</h3>
+
+                <p>PNG, JPG or JPEG</p>
+
+                <input
+                    type="file"
+                    name="image"
+                    accept="image/png,image/jpeg,image/jpg"
+                    required>
+
+            </label>
+
+            <button type="submit" class="predict-btn">
+                🤖 Predict Digit
+            </button>
+
+        </form>
+
+        <!-- Navigation -->
+
+        <div class="menu-buttons">
+
+            <a href="/architecture" class="menu-btn architecture">
+                🧠 CNN Architecture
+            </a>
+
+            <a href="/model-info" class="menu-btn info">
+                📊 Model Information
+            </a>
+
+            <a href="/performance" class="menu-btn performance">
+                📈 Training Performance
+            </a>
+
+            <a href="https://github.com/" target="_blank" class="menu-btn github">
+                💻 GitHub Repository
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
